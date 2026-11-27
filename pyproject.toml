@@ -1,0 +1,20 @@
+[project]
+name = "aliexpress-listing-scraper"
+version = "1.0.0"
+description = "Save an AliExpress item page to a folder: title, price, specs, description, and images."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+keywords = ["aliexpress", "scraper", "browserless"]
+dependencies = ["httpx>=0.27"]
+
+[project.scripts]
+aliexpress-scrape = "aliexpress_scraper.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
